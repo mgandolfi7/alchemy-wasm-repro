@@ -1,0 +1,25 @@
+{
+  "name": "bundler",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:wrangler": "wrangler dev",
+    "typegen": "wrangler types",
+    "dev": "alchemy dev --app bundler",
+    "deploy": "alchemy deploy --app bundler",
+    "destroy": "alchemy destroy --app bundler",
+    "check": "tsc --noEmit"
+  },
+  "exports": {
+    "./alchemy": "./alchemy.run.ts"
+  },
+  "dependencies": {
+    		"esbuild-wasm": "0.28.0",
+    "alchemy": "0.90.1"
+  },
+  "devDependencies": {
+    "wrangler": "4.80.0",
+    "@cloudflare/workers-types": "4.20260405.1",
+    "@types/node": "25.5.2"
+  }
+}

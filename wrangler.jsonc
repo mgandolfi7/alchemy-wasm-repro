@@ -1,0 +1,20 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "bundler",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-04-07",
+	"dev": {
+		"port": 3000,
+		"inspector_port": 9300
+	},
+	"vars": {
+		"ENVIRONMENT": "dev"
+	},
+	"rules": [
+		{
+			"type": "CompiledWasm",
+			"globs": ["**/*.wasm"],
+			"fallthrough": true
+		}
+	]
+}
